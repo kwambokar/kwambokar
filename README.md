@@ -10,7 +10,7 @@
 <div align="center">
   
   ```diff
-  + Data Scientist | Analytics Expert | Book Lover +
+  + Data Engineer | Analytics Expert | Book Lover +
   ```
   
 </div>
